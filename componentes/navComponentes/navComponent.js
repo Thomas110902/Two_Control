@@ -1,4 +1,4 @@
-import { obtenerProductos } from "../../control/milocalStorage.js";
+import { obtenerProductos } from "../control/milocalStorage.js";
 export function obtenerNav(){
     let nav = document.createElement('div');
     nav.className = "nav";
@@ -28,6 +28,10 @@ export function obtenerNav(){
     carrito.className= "carrito" ;
     
     let divItem = document.createElement('div');
+        divItem.textContent = "";
+    //Cuantos elementos hay en el carrito
+  
+    divItem.textContent=obtenerProductos().length;
     divItem.className = "div-item";
   
     

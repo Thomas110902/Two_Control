@@ -1,7 +1,6 @@
-import { header } from "./components/header/headerComponent.js";
-import { seccion1 } from "./components/seccion1/seccion1Component.js";
-import { cargarNav } from "./components/nav/navComponent.js";
-
+import { header } from "./componentes/header/headerComponent.js";
+import { seccion1 } from "./componentes/seccion1/seccion1.js";
+import { obtenerNav } from "./componentes/navComponentes/navComponent.js";
 
 let listaDeCompras = localStorage.getItem("carrito");
 
@@ -27,7 +26,7 @@ function seccion(){
     seccion.appendChild(seccion1());
 
     // nav
-    seccion.appendChild(cargarNav());
+    seccion.appendChild(obtenerNav());
 
     return seccion;
 }
